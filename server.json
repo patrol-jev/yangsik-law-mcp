@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "kr.ai.patrol/yangsik-law",
+  "title": "법령 맞춤 (Yangsik Law)",
+  "description": "Check Korean statute and ordinance citations in a document against the official current text.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://patrol.ai.kr/yangsik/law/mcp"
+    }
+  ]
+}
