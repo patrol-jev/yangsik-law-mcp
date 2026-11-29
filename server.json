@@ -2,8 +2,23 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "kr.ai.patrol/yangsik-law",
   "title": "법령 맞춤 (Yangsik Law)",
-  "description": "Check Korean statute and ordinance citations in a document against the official current text.",
-  "version": "1.0.0",
+  "description": "Code, not a model, checks the law citations in a Korean document against today's law.go.kr text.",
+  "version": "1.1.0",
+  "websiteUrl": "https://patrol.ai.kr/yangsik/law",
+  "repository": {
+    "url": "https://github.com/patrol-jev/yangsik-law-mcp",
+    "source": "github",
+    "id": "1476397847"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/patrol-jev/yangsik-law-mcp/main/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "600x600"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",

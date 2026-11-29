@@ -11,7 +11,17 @@ Read-only, no model, no sign-in.
 
 - 화면: <https://patrol.ai.kr/yangsik/law> (문서를 넣으면 검증 판과 수정 표시 hwpx 까지)
 - MCP 주소(Streamable HTTP · 로그인 없음): `https://patrol.ai.kr/yangsik/law/mcp`
+- MCP 레지스트리: `kr.ai.patrol/yangsik-law`
 - 한글 문서를 모양까지 맞춰 짓는 자매 서버: [yangsik-mcp](https://github.com/patrol-jev/yangsik-mcp)
+
+## 어떻게 다른가
+
+- **법령을 찾아 주는 도구가 아닙니다. 문서를 넣으면 그 문서가 댄 근거를 짚습니다.** 보고서 · 공문 · 계획서의 근거 확인 하나로 좁혔습니다.
+- **1차는 코드가 봅니다.** 인용을 읽고 법제처 원문과 견주는 데 모델이 끼지 않아, 같은 문서에는 늘 같은 답이 나옵니다.
+- **문서째 봅니다.** 문서 날짜 뒤에 바뀐 조문 · 빠진 제재 조문 · 그 조에 닿는 과태료 별표 행 · 조례가 상위법 개정을 따라갔는지를 한 번에. 화면에서는 고칠 곳을 표시한 hwpx 로 돌려줍니다.
+
+Not a law search engine: give it a document and it checks the citations that document relies on.
+The first pass is plain code against the official text, so the same document always gets the same answer.
 
 ## 무엇을 보나
 
