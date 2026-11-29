@@ -1,4 +1,4 @@
-# 법령 맞춤 (Yangsik Law) Korean law citation check MCP server
+# 법령 맞춤 (Yangsik Law)
 
 <img src="logo.png" width="96" alt="">
 
