@@ -100,6 +100,22 @@ curl -s -X POST https://patrol.ai.kr/yangsik/law/mcp -H "content-type: applicati
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"check_law","arguments":{"text":"「폐기물관리법」 제999조"}}}'
 ```
 
+## 시험
+
+| 파일 | 들어 있는 것 |
+|---|---|
+| [`test/cases.json`](test/cases.json) | 지어낸 글 넷(없는 조문 · 조 제목 다름 등) |
+| [`test/expected.json`](test/expected.json) | 그 답(인용마다의 표시 · 살필 것) |
+| [`test/check.test.mjs`](test/check.test.mjs) | 서버 답과 적어 둔 답을 견주는 시험 |
+
+```
+node test/check.test.mjs            # 서버 답이 적어 둔 답과 같은지
+node test/check.test.mjs --update   # 지금 답으로 적어 둔 답을 새로 씀
+```
+
+법제처의 지금 원문과 견주므로, 법령이 바뀌면 「다름」이 날 수 있습니다.\
+Node.js 18 이상, 의존 꾸러미는 없습니다.
+
 ## 알아 둘 것
 
 - 대한민국 법령 · 자치법규만 봅니다.\
@@ -112,5 +128,5 @@ curl -s -X POST https://patrol.ai.kr/yangsik/law/mcp -H "content-type: applicati
 ## 이 저장소
 
 서버는 `https://patrol.ai.kr`에서 돌아갑니다.\
-이 저장소에는 쓰는 법 · 레지스트리 설명(`server.json`) · 본보기 입력이 있습니다.\
+이 저장소에는 쓰는 법 · 레지스트리 설명(`server.json`) · 본보기 입력 · 시험이 있습니다.\
 문의 · 고칠 점은 Issues로 남겨 주세요. 문서와 본보기는 MIT입니다.
