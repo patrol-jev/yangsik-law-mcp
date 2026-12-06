@@ -2,6 +2,8 @@
 
 <img src="logo.png" width="96" alt="">
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/patrol-jev-yangsik-law-mcp-ffh2ax?v=9793a3e81750eedaa50361ee91f1c06d)](https://m8ven.ai/mcp/patrol-jev-yangsik-law-mcp-ffh2ax?s=readme)
+
 **문서가 인용한 법령 · 조례의 조문 · 별표를 법제처의 지금 원문과 견주는** 원격 MCP 서버입니다.\
 보고서 · 공문 · 계획서를 넣습니다.\
 모델을 쓰지 않습니다. 법제처에는 법령 이름과 조 번호만 묻고, 문서 글은 남기지 않습니다.
